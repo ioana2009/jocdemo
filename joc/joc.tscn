@@ -1,0 +1,19 @@
+[gd_scene load_steps=2 format=3 uid="uid://bo8vmsrtgk0n2"]
+
+[ext_resource type="Script" uid="uid://fuarnahwowif" path="res://collision_shape_2d.gd" id="1_pgw3l"]
+
+[node name="joc" type="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Sprite2D"]
+script = ExtResource("1_pgw3l")
+
+[node name="TileMap" type="TileMap" parent="."]
+format = 2
+
+[node name="player" type="CharacterBody2D" parent="TileMap"]
+
+[node name="Sprite2D" type="Sprite2D" parent="TileMap/player"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="TileMap/player/Sprite2D"]
